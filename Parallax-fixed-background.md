@@ -1,0 +1,90 @@
+Welcome to the Parallax-Fixed-Background wiki!
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<link href='main.css' rel="stylesheet">
+</head>
+
+<body>
+
+
+<div class="bg"></div>
+
+<div class="content">
+
+	<h1>Title 01</h1>
+
+	<hr>
+
+	<h4>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc a fringilla elit, eu aliquet nulla. Nulla ac neque ac magna dignissim consequat eget in ligula. Nunc porttitor sem est. Nulla massa odio, auctor vitae nibh sit amet, bibendum rhoncus mauris. Nullam dapibus laoreet lacus ac venenatis. Nullam quam libero, cursus non vulputate sed, cursus ut dolor. Proin rutrum varius purus a blandit.<br></h4>
+
+		
+	<div class="window">
+		<div class="mask">
+			<div class="wrapper">
+				<h1>James Clark Maxwell</h1>
+				<h2>Social Researcher</h2>
+			</div>
+		</div>
+	</div>
+
+
+
+	<h1>Title 02</h1>
+
+	<hr>
+
+	<h4>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc a fringilla elit, eu aliquet nulla. Nulla ac neque ac magna dignissim consequat eget in ligula. Nunc porttitor sem est. Nulla massa odio, auctor vitae nibh sit amet, bibendum rhoncus mauris. Nullam dapibus laoreet lacus ac venenatis. Nullam quam libero, cursus non vulputate sed, cursus ut dolor. Proin rutrum varius purus a blandit.<br></h4>
+
+	<hr>
+
+	<div class="talks">
+		<div class="talk talk1">
+			<h3>10:00 A.M. Talk</h3><br>
+			<img src="talk1.jpg">
+			<p>Culpa qui officia deserunt mollit anim id est laborum.</p><br><br>
+			<a href="#">Read More</a>
+		</div>
+
+		<div class="talk talk2">
+			<h3>11:00 A.M. Talk</h3><br>
+			<img src="talk2.jpg" width="200px">
+			<p>Adipisicing elit, sed do eiusmod
+			tempor incididunt.</p><br><br>
+			<a href="#">Read More</a>
+		</div>
+
+		<div class="talk talk3">
+			<h3>12:00 P.M. Talk</h3><br>
+			<img src="talk3.jpg" width="200px">
+			<p>Reprehenderit in voluptate velit esse
+			cillum pariatur.</p><br><br>
+			<a href="#">Read More</a>
+		</div>
+	</div>
+
+
+</div>
+
+
+
+<ul class="footer">
+		
+		<li> Home </li>
+		<li> Speakers </li>
+		<li> About Us </li>
+		<li> Contact Us </li>
+
+
+</ul>
+
+
+
+
+
+<script src="jquery.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
